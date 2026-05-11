@@ -1,19 +1,9 @@
-# Project Summary (Resume-Ready)
+Tools: Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
-## Short Description (3–5 lines)
 
-Analyzed electronics sales data for a retail chain using Python to identify customer behavior patterns and improve retention strategies. Applied Linear Regression to predict average spending, a Decision Tree classifier to forecast next-month purchases, and K-Means clustering to segment customers into actionable groups. Performed end-to-end data preprocessing, EDA with temporal analysis, and model evaluation using standard ML metrics. Identified three distinct customer segments and provided data-driven recommendations for targeted marketing and inventory planning.
 
----
-
-## One-liner for CV/Resume
-
-**Customer Behavior Analysis for Retail Electronics** — End-to-end data science project covering EDA, regression, classification (Decision Tree), and customer segmentation (K-Means) on 1000+ transaction records. Python, Scikit-learn, Pandas, Matplotlib.
-
----
-
-## Tags / Skills to List
-
-`Python` `Pandas` `Scikit-learn` `Matplotlib` `Seaborn` `Jupyter Notebook`  
-`Linear Regression` `Decision Tree` `K-Means Clustering` `PCA`  
-`EDA` `Feature Engineering` `Data Preprocessing` `Data Visualization`
+Performed end-to-end customer behavior analysis on 1000+ retail electronics transactions using Python, including preprocessing, EDA, and temporal trend analysis
+Applied Linear Regression, Decision Tree classification, and K-Means clustering to model spending behavior, purchase prediction, and customer segmentation
+Identified 3 distinct customer segments and generated actionable insights for targeted marketing and inventory optimization
+Evaluated ML models using standard metrics and visual analytics with Pandas, Scikit-learn, Matplotlib, and Seaborn
+Delivered data-driven business recommendations to improve retention and customer targeting strategies
